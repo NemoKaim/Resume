@@ -1,0 +1,617 @@
+{
+  "languages": {
+    "ru": {
+      "profile": {
+        "name": "Ларин Никита",
+        "position": "Разработчик программного обеспечения",
+        "subtitle": "Веб-приложения, Настольные программы, Автоматизация бизнеса",
+        "availability": "Проектное сотрудничество и работа в штате; удалённо или в офисе в Алматы",
+        "location": "Алматы, Казахстан",
+        "phone": "+7 700 263 81 94",
+        "email": "vtbyyubt@gmail.com",
+        "whatsapp": "https://wa.me/77002638194"
+      },
+      "about": "Разработчик программного обеспечения с коммерческим опытом с 2024 года. Создаю веб-приложения, настольные программы и специализированные инструменты. Работаю с заказчиками напрямую: от обсуждения задачи и проектирования до реализации, внедрения и дальнейшей поддержки. Имею опыт разработки внутренних B2B-систем, самостоятельного выпуска программных продуктов и создания сложных технических систем.",
+      "experience": [
+        {
+          "title": "C# Разработчик, Three A",
+          "date": "2024 - настоящее время",
+          "description": "Разработка и поддержка внутреннего веб-приложения для расчёта цен и формирования коммерческих предложений в Excel и PDF.",
+          "details": [
+            "Интеграция с базами данных",
+            "Проектирование архитектуры приложений и API",
+            "Общение с заказчиками, согласование требований и сроков"
+          ],
+          "links": [
+            {
+              "label": "Примеры работ",
+              "url": "portfolio.html#ru"
+            },
+            {
+              "label": "Сайт компании",
+              "url": "https://www.threea.kz/"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "title": "Веб-приложения",
+          "description": "Личные кабинеты, административные панели, веб-сервисы."
+        },
+        {
+          "title": "Настольные программы",
+          "description": "Редакторы, утилиты и специализированные инструменты для ПК."
+        },
+        {
+          "title": "Автоматизация бизнеса",
+          "description": "Расчёты, обработка данных, формирование Excel и PDF."
+        },
+        {
+          "title": "Внутренние системы",
+          "description": "Базы данных, API, интеграции и инструменты для сотрудников."
+        },
+        {
+          "title": "Доработка и поддержка ПО",
+          "description": "Новые функции, исправление ошибок и развитие существующих приложений."
+        },
+        {
+          "title": "Интерактивные приложения",
+          "description": "3D-приложения, симуляторы и игры."
+        }
+      ],
+      "personal": [
+        {
+          "title": "Gear Engine",
+          "date": "2025 - настоящее время",
+          "description": "Собственный кроссплатформенный движок и редактор на C++ / Vulkan. Реализованы графика, визуальное программирование, скриптовая VM и инструменты для создания приложений.",
+          "details": [],
+          "links": []
+        },
+        {
+          "title": "Unity / Steam",
+          "date": "07-2022 - настоящее время",
+          "description": "Выпущены Lobotomy и 100 Dogs; PersonaNet в разработке. Полный цикл разработки, публикации и поддержки игр.",
+          "details": [],
+          "links": []
+        }
+      ],
+      "skills": [
+        "C#",
+        ".NET Core",
+        "ASP.NET",
+        "Blazor",
+        "Unity",
+        "Steamworks SDK",
+        "C++",
+        "Vulkan",
+        "CMake",
+        "SQL",
+        "MySQL",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Git",
+        "GitHub"
+      ],
+      "education": [
+        {
+          "title": "Разработчик программного обеспечения",
+          "date": "09-2022 - 06-2025",
+          "institution": "ЦАТЭК (Колледж Алматы)",
+          "details": "Казахстан, (GPA) 3.6. Красный диплом"
+        },
+        {
+          "title": "Информационные Системы",
+          "date": "09-2025 - настоящее время",
+          "institution": "Туран Университет Алматы",
+          "details": "Казахстан"
+        }
+      ],
+      "courses": [
+        {
+          "title": "Новосибирская академия дизайна и программирования",
+          "date": "06-2021"
+        }
+      ],
+      "languages": "русский: родной, английский: B2",
+      "portfolio_intro": "Коммерческие и самостоятельные проекты: от внутренних инструментов для бизнеса до сложных настольных и интерактивных приложений. В каждом проекте указаны моя роль, реализованные возможности и доступные демонстрации.",
+      "cta_title": "Есть задача для разработки?",
+      "cta_text": "Рассматриваю отдельные проекты и постоянную работу. Готов обсудить требования, сроки и формат сотрудничества.",
+      "section_titles": [
+        "О себе",
+        "Коммерческий опыт",
+        "Что я могу разработать",
+        "Самостоятельные проекты",
+        "Технологии",
+        "Образование",
+        "Курсы / сертификаты",
+        "Языки"
+      ],
+      "category_titles": [
+        "Коммерческая разработка",
+        "Приложения и инструменты",
+        "Игры и интерактивные проекты"
+      ]
+    },
+    "en": {
+      "profile": {
+        "name": "Nikita Larin",
+        "position": "Software Developer",
+        "subtitle": "Web applications, Desktop software, Business automation",
+        "availability": "Project-based work and full-time employment; remote or on-site in Almaty",
+        "location": "Almaty, Kazakhstan",
+        "phone": "+7 700 263 81 94",
+        "email": "vtbyyubt@gmail.com",
+        "whatsapp": "https://wa.me/77002638194"
+      },
+      "about": "Software developer with commercial experience since 2024. I build web applications, desktop software and specialized tools. I work directly with clients, from discussing requirements and designing solutions to implementation, deployment and ongoing support. My experience includes internal B2B systems, independently shipped products and complex software systems.",
+      "experience": [
+        {
+          "title": "C# Developer, Three A",
+          "date": "2024 - present",
+          "description": "Development and maintenance of an internal web application for pricing and generating commercial proposals in Excel and PDF.",
+          "details": [
+            "Database integration",
+            "Application architecture and API design",
+            "Communication with clients, requirements and deadlines coordination"
+          ],
+          "links": [
+            {
+              "label": "View projects",
+              "url": "portfolio.html#en"
+            },
+            {
+              "label": "Company website",
+              "url": "https://www.threea.kz/"
+            }
+          ]
+        }
+      ],
+      "services": [
+        {
+          "title": "Web applications",
+          "description": "Customer portals, administration panels and web services."
+        },
+        {
+          "title": "Desktop software",
+          "description": "Editors, utilities and specialized PC tools."
+        },
+        {
+          "title": "Business automation",
+          "description": "Calculations, data processing, Excel and PDF generation."
+        },
+        {
+          "title": "Internal systems",
+          "description": "Databases, APIs, integrations and employee tools."
+        },
+        {
+          "title": "Software maintenance",
+          "description": "New features, bug fixes and improvements to existing software."
+        },
+        {
+          "title": "Interactive applications",
+          "description": "3D applications, simulations and games."
+        }
+      ],
+      "personal": [
+        {
+          "title": "Gear Engine",
+          "date": "2025 - present",
+          "description": "Custom cross-platform C++ / Vulkan engine and editor with graphics, visual scripting, a scripting VM and application creation tools.",
+          "details": [],
+          "links": []
+        },
+        {
+          "title": "Unity / Steam",
+          "date": "07-2022 - present",
+          "description": "Shipped Lobotomy and 100 Dogs; PersonaNet is in development. Full game development, publishing and support cycle.",
+          "details": [],
+          "links": []
+        }
+      ],
+      "skills": [
+        "C#",
+        ".NET Core",
+        "ASP.NET",
+        "Blazor",
+        "Unity",
+        "Steamworks SDK",
+        "C++",
+        "Vulkan",
+        "CMake",
+        "SQL",
+        "MySQL",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Git",
+        "GitHub"
+      ],
+      "education": [
+        {
+          "title": "Software Developer",
+          "date": "09-2022 - 06-2025",
+          "institution": "CATEC (Almaty College)",
+          "details": "Kazakhstan, (GPA) 3.6. Red Diploma"
+        },
+        {
+          "title": "Information Systems",
+          "date": "09-2025 - present",
+          "institution": "Turan University Almaty",
+          "details": "Kazakhstan"
+        }
+      ],
+      "courses": [
+        {
+          "title": "Novosibirsk Academy of Design and Programming",
+          "date": "06-2021"
+        }
+      ],
+      "languages": "Russian: native, English: B2",
+      "portfolio_intro": "Commercial and independent projects, from internal business tools to complex desktop and interactive applications. Each project describes my role, implemented features and available demonstrations.",
+      "cta_title": "Have a software project in mind?",
+      "cta_text": "I am available for individual projects and full-time employment. Let’s discuss requirements, timelines and the best way to collaborate.",
+      "section_titles": [
+        "About me",
+        "Commercial experience",
+        "What I can build",
+        "Independent projects",
+        "Technical skills",
+        "Education",
+        "Courses / certificates",
+        "Languages"
+      ],
+      "category_titles": [
+        "Commercial development",
+        "Applications and tools",
+        "Games and interactive projects"
+      ]
+    }
+  },
+  "projects": [
+    {
+      "id": "three-a",
+      "category": 0,
+      "media": [],
+      "ru": {
+        "title": "Коммерческие предложения, техобслуживание и ремонт",
+        "kind": "Коммерческий проект",
+        "date": "2024 - настоящее время",
+        "tagline": "Three A, Внутреннее B2B-приложение",
+        "description": "Сотрудники Three A готовят предложения клиентам, рассчитывают стоимость обслуживания объектов и отслеживают ремонт оборудования.",
+        "features": [
+          "Расчёт коммерческого предложения и выгрузка документа в Excel или PDF.",
+          "Расчёт годовой и месячной стоимости обслуживания с учётом оборудования, условий работ, расстояния и скидки.",
+          "Сервисная заявка от диагностики до выдачи оборудования. Инженер фиксирует решение о ремонте, логист обрабатывает запрос материалов."
+        ],
+        "role": "C# разработчик",
+        "status": "В эксплуатации",
+        "tags": [
+          "ASP.NET Core",
+          "Blazor",
+          "C#",
+          "MySQL"
+        ],
+        "technical": [
+          "Разработка и поддержка приложения на ASP.NET Core и Blazor",
+          "Проектирование архитектуры приложения и API",
+          "Интеграция с базой данных",
+          "Генерация документов в Excel и PDF",
+          "Сбор требований и согласование сроков с заказчиками"
+        ],
+        "note": "Внутреннее приложение. Публичной демонстрации пока нет.",
+        "links": [
+          {
+            "label": "Сайт компании",
+            "url": "https://www.threea.kz/"
+          }
+        ]
+      },
+      "en": {
+        "title": "Quotations, maintenance pricing and repairs",
+        "kind": "Commercial project",
+        "date": "2024 - present",
+        "tagline": "Three A, Internal B2B application",
+        "description": "Three A staff prepare customer quotes, price site maintenance and track equipment repairs.",
+        "features": [
+          "Calculate a quotation and export the document to Excel or PDF.",
+          "Calculate annual and monthly maintenance fees from the equipment list, working conditions, distance and discount.",
+          "Track repairs from inspection to equipment handover. Engineers record repair decisions and logistics staff handle material requests."
+        ],
+        "role": "C# developer",
+        "status": "In production",
+        "tags": [
+          "ASP.NET Core",
+          "Blazor",
+          "C#",
+          "MySQL"
+        ],
+        "technical": [
+          "Development and maintenance of an ASP.NET Core and Blazor application",
+          "Application architecture and API design",
+          "Database integration",
+          "Excel and PDF document generation",
+          "Requirements gathering and deadline coordination with clients"
+        ],
+        "note": "Internal application. No public demonstration is available yet.",
+        "links": [
+          {
+            "label": "Company website",
+            "url": "https://www.threea.kz/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gear-engine",
+      "category": 1,
+      "media": [],
+      "ru": {
+        "title": "Gear Engine",
+        "kind": "Самостоятельный проект",
+        "date": "2025 - настоящее время",
+        "tagline": "Игровой движок на C++ с рендером на Vulkan",
+        "description": "Движок с редактором сцен и отдельным рантаймом для сборки готовых игр. Помимо графики включает свой скриптовый язык с визуальными нодами, систему рефлексии типов, аудиодвижок и физику.",
+        "features": [
+          "Редактор сцен и ассетов",
+          "Визуальное программирование и собственный скриптовый язык",
+          "Рендеринг, звук, физика и экспорт приложений"
+        ],
+        "role": "Единственный разработчик",
+        "status": "В активной разработке",
+        "tags": [
+          "C++",
+          "Vulkan",
+          "CMake",
+          "Jolt Physics",
+          "Assimp",
+          "FreeType",
+          "Python (кодогенерация)"
+        ],
+        "technical": [
+          "Рендер на Vulkan: настраиваемый пайплайн проходов (RenderPipeline / RendererFeature), PBR-освещение, теневые карты для направленного света, IBL и skybox из HDR-карт, пост-эффекты",
+          "Скриптовый язык AetherScript: лексер, парсер, семантический анализ, компиляция в байткод, верификатор байткода, дизассемблер и виртуальная машина",
+          "Визуальное программирование на нодах: скрипт можно писать кодом или собирать графом нод и переключаться между представлениями в любой момент",
+          "Система рефлексии типов (TypeDB, Variant, PropertyInfo) - на её основе работают инспектор в редакторе и сериализация сцен",
+          "Редактор: работа со сценами, ассетами, гизмо, undo/redo, IPC между редактором и рантаймом",
+          "Аудиодвижок: микшер, шины, DSP, 3D-звук; бэкенды WASAPI (Windows) и CoreAudio (macOS)",
+          "Физика на базе Jolt Physics через абстрактный бэкенд-слой",
+          "Кроссплатформенный слой окон и ввода: Win32 и Cocoa",
+          "Сборка на CMake с пресетами, кодогенерация биндингов и экспортов на Python"
+        ],
+        "note": "",
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/NemoKaim/AetherEngine"
+          }
+        ]
+      },
+      "en": {
+        "title": "Gear Engine",
+        "kind": "Independent project",
+        "date": "2025 - present",
+        "tagline": "C++ game engine with a Vulkan renderer",
+        "description": "An engine with a scene editor and a separate runtime for shipping built games. Besides graphics it includes a custom scripting language with visual nodes, a type reflection system, an audio engine and physics.",
+        "features": [
+          "Scene and asset editor",
+          "Visual scripting and a custom scripting language",
+          "Rendering, audio, physics and application export"
+        ],
+        "role": "Sole developer",
+        "status": "In active development",
+        "tags": [
+          "C++",
+          "Vulkan",
+          "CMake",
+          "Jolt Physics",
+          "Assimp",
+          "FreeType",
+          "Python (code generation)"
+        ],
+        "technical": [
+          "Vulkan renderer: configurable render pass pipeline (RenderPipeline / RendererFeature), PBR lighting, directional shadow maps, IBL and skybox from HDR maps, post-processing effects",
+          "AetherScript scripting language: lexer, parser, semantic analysis, bytecode compilation, bytecode verifier, disassembler and virtual machine",
+          "Node-based visual scripting: a script can be written as code or built as a node graph, switching between the two views at any time",
+          "Type reflection system (TypeDB, Variant, PropertyInfo) powering the editor inspector and scene serialization",
+          "Editor: scenes, assets, gizmos, undo/redo, IPC between editor and runtime",
+          "Audio engine: mixer, buses, DSP, 3D sound; WASAPI (Windows) and CoreAudio (macOS) backends",
+          "Physics based on Jolt Physics behind an abstract backend layer",
+          "Cross-platform window and input layer: Win32 and Cocoa",
+          "CMake build with presets, Python code generation for bindings and exports"
+        ],
+        "note": "",
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/NemoKaim/AetherEngine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "personanet",
+      "category": 2,
+      "media": [],
+      "ru": {
+        "title": "PersonaNet",
+        "kind": "Самостоятельный проект",
+        "date": "2025 - настоящее время",
+        "tagline": "3D-хоррор в духе тамагочи, страница открыта в Steam",
+        "description": "Игра, стилизованная под «потерянную» игру 2000-х: игрок заботится о жителях маленькой деревни, а со временем привычный мир начинает ломаться и превращается в психологический хоррор.",
+        "features": [
+          "Геймдизайн и сюжет: дизайн-документы по лору, персонажам и геймплейным циклам",
+          "Шесть жителей деревни, у каждого своя мини-игра и «искажённая» версия во втором цикле",
+          "Стилизация под ретро-консоль: запуск через меню в духе PS2, глитч-эффекты и сломанные сцены",
+          "Подготовка и публикация страницы в Steam"
+        ],
+        "role": "Разработчик, геймдизайнер и автор сюжета",
+        "status": "В разработке",
+        "tags": [
+          "Unity",
+          "C#",
+          "Steamworks SDK"
+        ],
+        "technical": [],
+        "note": "",
+        "links": [
+          {
+            "label": "Открыть в Steam",
+            "url": "https://store.steampowered.com/app/4704890/PersonaNet/"
+          }
+        ]
+      },
+      "en": {
+        "title": "PersonaNet",
+        "kind": "Independent project",
+        "date": "2025 - present",
+        "tagline": "3D Tamagotchi-like horror game, Steam page is live",
+        "description": "A game styled as a lost 2000s title: the player cares for the residents of a small village, until the familiar world starts to break down and turns into psychological horror.",
+        "features": [
+          "Game design and story: design documents covering lore, characters and gameplay loops",
+          "Six village residents, each with their own minigame and a distorted version in the second loop",
+          "Retro console styling: launched through a PS2-like menu, glitch effects and broken scenes",
+          "Steam store page preparation and publishing"
+        ],
+        "role": "Developer, game designer and writer",
+        "status": "In development",
+        "tags": [
+          "Unity",
+          "C#",
+          "Steamworks SDK"
+        ],
+        "technical": [],
+        "note": "",
+        "links": [
+          {
+            "label": "View on Steam",
+            "url": "https://store.steampowered.com/app/4704890/PersonaNet/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lobotomy",
+      "category": 2,
+      "media": [],
+      "ru": {
+        "title": "Lobotomy",
+        "kind": "Самостоятельный проект",
+        "date": "2024 - 2025",
+        "tagline": "Игра для PC, издана в Steam",
+        "description": "Проект от прототипа до релиза в Steam: геймплей, UI, сохранения, сборка и публикация страницы в магазине.",
+        "features": [
+          "Разработка игровой логики и UI",
+          "Система сохранений",
+          "Интеграция Steam API: достижения, сборки, настройка страницы",
+          "Оптимизация производительности, пост-релизные обновления и фиксы"
+        ],
+        "role": "Единственный разработчик",
+        "status": "Релиз",
+        "tags": [
+          "Unity",
+          "C#",
+          "Steamworks SDK"
+        ],
+        "technical": [],
+        "note": "",
+        "links": [
+          {
+            "label": "Открыть в Steam",
+            "url": "https://store.steampowered.com/app/3505700/Lobotomy/"
+          }
+        ]
+      },
+      "en": {
+        "title": "Lobotomy",
+        "kind": "Independent project",
+        "date": "2024 - 2025",
+        "tagline": "PC game published on Steam",
+        "description": "From prototype to Steam release: gameplay, UI, save system, builds and store page setup.",
+        "features": [
+          "Game logic and UI development",
+          "Save system",
+          "Steam API integration: achievements, builds, store page setup",
+          "Performance optimization, post-release updates and fixes"
+        ],
+        "role": "Sole developer",
+        "status": "Released",
+        "tags": [
+          "Unity",
+          "C#",
+          "Steamworks SDK"
+        ],
+        "technical": [],
+        "note": "",
+        "links": [
+          {
+            "label": "View on Steam",
+            "url": "https://store.steampowered.com/app/3505700/Lobotomy/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "100-dogs",
+      "category": 2,
+      "media": [],
+      "ru": {
+        "title": "100 Dogs",
+        "kind": "Самостоятельный проект",
+        "date": "2023 - 2024",
+        "tagline": "Игра для PC, издана в Steam",
+        "description": "Полный цикл разработки и публикации: от прототипа до релиза и поддержки после выхода.",
+        "features": [
+          "Геймплейные механики и уровни",
+          "UI и меню",
+          "Настройка сборок и достижений в Steam",
+          "Поддержка и обновления после релиза"
+        ],
+        "role": "Единственный разработчик",
+        "status": "Релиз",
+        "tags": [
+          "Unity",
+          "C#",
+          "Steamworks SDK"
+        ],
+        "technical": [],
+        "note": "",
+        "links": [
+          {
+            "label": "Открыть в Steam",
+            "url": "https://store.steampowered.com/app/3048670/100_Dogs/"
+          }
+        ]
+      },
+      "en": {
+        "title": "100 Dogs",
+        "kind": "Independent project",
+        "date": "2023 - 2024",
+        "tagline": "PC game published on Steam",
+        "description": "Full development and publishing cycle: from prototype to release and post-launch support.",
+        "features": [
+          "Gameplay mechanics and levels",
+          "UI and menus",
+          "Steam builds and achievements setup",
+          "Post-release support and updates"
+        ],
+        "role": "Sole developer",
+        "status": "Released",
+        "tags": [
+          "Unity",
+          "C#",
+          "Steamworks SDK"
+        ],
+        "technical": [],
+        "note": "",
+        "links": [
+          {
+            "label": "View on Steam",
+            "url": "https://store.steampowered.com/app/3048670/100_Dogs/"
+          }
+        ]
+      }
+    }
+  ]
+}
